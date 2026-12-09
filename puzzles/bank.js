@@ -3,94 +3,10 @@ window.GRAPHFABLES_BANK = {
  "game": "GraphFables",
  "seed": "graphfables-v1",
  "generator": "build-bank.js v1",
- "firstDay": "2026-12-21",
+ "firstDay": "2026-12-10",
  "daily": [
   {
    "id": "gr-d-0001",
-   "template": "fn-domain-sqrt",
-   "concept": "functions",
-   "level": 1,
-   "title": "Where is it defined?",
-   "prompt": "For real numbers, what is the domain of f(x) = √(x − 5)?",
-   "choices": [
-    "x > 5",
-    "All real numbers",
-    "x ≥ 5",
-    "x ≥ −5"
-   ],
-   "answer": 2,
-   "explanation": "The inside must not be negative: x − 5 ≥ 0, so x ≥ 5. Zero is allowed: √0 = 0. x > 5: left out x = 5, where the root is √0 = 0. All real numbers: forgot that square roots of negative numbers aren't real. x ≥ −5: flipped the sign of the 5.",
-   "moral": "A square root needs what's inside to be zero or more.",
-   "difficultyInputs": {
-    "level": 1,
-    "steps": 1,
-    "words": 13
-   },
-   "difficulty": 2.76,
-   "seed": "graphfables-v1:w0-1:0",
-   "capstone": false,
-   "date": "2026-12-21",
-   "serial": 1,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "gr-d-0002",
-   "template": "tr-shift-h",
-   "concept": "transformations",
-   "level": 1,
-   "title": "Which way?",
-   "prompt": "The graph of y = (x − 3)³ is the graph of y = x³ moved…",
-   "choices": [
-    "3 units right",
-    "3 units up",
-    "3 units left",
-    "3 units down"
-   ],
-   "answer": 0,
-   "explanation": "Every point moves to where x − 3 takes the old x-value: the old x = 0 is now at x = 3, 3 units right. 3 units up: treated a change inside the function as a vertical shift. 3 units left: read the minus sign as the direction: inside the function, shifts go the opposite way. 3 units down: treated a change inside the function as a vertical shift, and down.",
-   "moral": "Inside the function, shifts go the opposite way to the sign.",
-   "difficultyInputs": {
-    "level": 1,
-    "steps": 1,
-    "words": 16
-   },
-   "difficulty": 2.82,
-   "seed": "graphfables-v1:w0-0:0",
-   "capstone": false,
-   "date": "2026-12-22",
-   "serial": 2,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "gr-d-0003",
-   "template": "lg-rules",
-   "concept": "logarithms",
-   "level": 2,
-   "title": "Log rules",
-   "prompt": "Which equals log(u·v), for positive u and v?",
-   "choices": [
-    "log u + log v",
-    "u · log v",
-    "log u · log v",
-    "log(u + v)"
-   ],
-   "answer": 0,
-   "explanation": "A log turns multiplication into addition: log(u·v) = log u + log v. u · log v: treated u like a power. log u · log v: moved the multiplication outside the logs. log(u + v): turned the product into a sum inside the log.",
-   "moral": "Logs turn products into sums, not products into products.",
-   "difficultyInputs": {
-    "level": 2,
-    "steps": 1,
-    "words": 8
-   },
-   "difficulty": 4.66,
-   "seed": "graphfables-v1:w0-3:0",
-   "capstone": false,
-   "date": "2026-12-23",
-   "serial": 3,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "gr-d-0004",
    "template": "ex-doubling",
    "concept": "exponentials",
    "level": 2,
@@ -113,12 +29,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 5.34,
    "seed": "graphfables-v1:w0-2:0",
    "capstone": false,
-   "date": "2026-12-24",
-   "serial": 4,
-   "puzzleVersion": 1
+   "date": "2026-12-10",
+   "serial": 1,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0005",
+   "id": "gr-d-0002",
    "template": "pl-multiplicity",
    "concept": "polynomials",
    "level": 3,
@@ -141,12 +57,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.84,
    "seed": "graphfables-v1:w0-4:0",
    "capstone": false,
-   "date": "2026-12-25",
-   "serial": 5,
-   "puzzleVersion": 1
+   "date": "2026-12-11",
+   "serial": 2,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0006",
+   "id": "gr-d-0003",
    "template": "rt-exponential",
    "concept": "rates",
    "level": 3,
@@ -169,12 +85,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.9,
    "seed": "graphfables-v1:w0-5:3",
    "capstone": false,
-   "date": "2026-12-26",
-   "serial": 6,
-   "puzzleVersion": 1
+   "date": "2026-12-12",
+   "serial": 3,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0007",
+   "id": "gr-d-0004",
    "template": "cap-inverse-shifted",
    "concept": "mixed",
    "level": "capstone",
@@ -197,12 +113,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 10.72,
    "seed": "graphfables-v1:w0-cap:0",
    "capstone": true,
-   "date": "2026-12-27",
-   "serial": 7,
-   "puzzleVersion": 1
+   "date": "2026-12-13",
+   "serial": 4,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0008",
+   "id": "gr-d-0005",
    "template": "fn-evaluate",
    "concept": "functions",
    "level": 1,
@@ -225,12 +141,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.66,
    "seed": "graphfables-v1:w1-1:1",
    "capstone": false,
-   "date": "2026-12-28",
-   "serial": 8,
-   "puzzleVersion": 1
+   "date": "2026-12-14",
+   "serial": 5,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0009",
+   "id": "gr-d-0006",
    "template": "tr-shift-v",
    "concept": "transformations",
    "level": 1,
@@ -253,12 +169,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.82,
    "seed": "graphfables-v1:w1-0:0",
    "capstone": false,
-   "date": "2026-12-29",
-   "serial": 9,
-   "puzzleVersion": 1
+   "date": "2026-12-15",
+   "serial": 6,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0010",
+   "id": "gr-d-0007",
    "template": "lg-solve",
    "concept": "logarithms",
    "level": 2,
@@ -281,12 +197,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 5.1,
    "seed": "graphfables-v1:w1-3:0",
    "capstone": false,
-   "date": "2026-12-30",
-   "serial": 10,
-   "puzzleVersion": 1
+   "date": "2026-12-16",
+   "serial": 7,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0011",
+   "id": "gr-d-0008",
    "template": "ex-percent",
    "concept": "exponentials",
    "level": 2,
@@ -309,12 +225,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 5.3,
    "seed": "graphfables-v1:w1-2:0",
    "capstone": false,
-   "date": "2026-12-31",
-   "serial": 11,
-   "puzzleVersion": 1
+   "date": "2026-12-17",
+   "serial": 8,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0012",
+   "id": "gr-d-0009",
    "template": "pl-constant",
    "concept": "polynomials",
    "level": 3,
@@ -337,12 +253,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.88,
    "seed": "graphfables-v1:w1-4:1",
    "capstone": false,
-   "date": "2027-01-01",
-   "serial": 12,
-   "puzzleVersion": 1
+   "date": "2026-12-18",
+   "serial": 9,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0013",
+   "id": "gr-d-0010",
    "template": "tr-order",
    "concept": "transformations",
    "level": 3,
@@ -365,12 +281,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 8.04,
    "seed": "graphfables-v1:w1-5:0",
    "capstone": false,
-   "date": "2027-01-02",
-   "serial": 13,
-   "puzzleVersion": 1
+   "date": "2026-12-19",
+   "serial": 10,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0014",
+   "id": "gr-d-0011",
    "template": "cap-half-lives",
    "concept": "mixed",
    "level": "capstone",
@@ -393,12 +309,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 10.84,
    "seed": "graphfables-v1:w1-cap:0",
    "capstone": true,
-   "date": "2027-01-03",
-   "serial": 14,
-   "puzzleVersion": 1
+   "date": "2026-12-20",
+   "serial": 11,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0015",
+   "id": "gr-d-0012",
    "template": "ex-step",
    "concept": "exponentials",
    "level": 1,
@@ -421,12 +337,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.76,
    "seed": "graphfables-v1:w2-1:0",
    "capstone": false,
-   "date": "2027-01-04",
-   "serial": 15,
-   "puzzleVersion": 1
+   "date": "2026-12-21",
+   "serial": 12,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0016",
+   "id": "gr-d-0013",
    "template": "tr-reflect",
    "concept": "transformations",
    "level": 1,
@@ -449,12 +365,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.78,
    "seed": "graphfables-v1:w2-0:0",
    "capstone": false,
-   "date": "2027-01-05",
-   "serial": 16,
-   "puzzleVersion": 1
+   "date": "2026-12-22",
+   "serial": 13,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0017",
+   "id": "gr-d-0014",
    "template": "fn-domain-fraction",
    "concept": "functions",
    "level": 2,
@@ -477,12 +393,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 5.3,
    "seed": "graphfables-v1:w2-2:0",
    "capstone": false,
-   "date": "2027-01-06",
-   "serial": 17,
-   "puzzleVersion": 1
+   "date": "2026-12-23",
+   "serial": 14,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0018",
+   "id": "gr-d-0015",
    "template": "pl-end",
    "concept": "polynomials",
    "level": 2,
@@ -505,12 +421,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 5.4,
    "seed": "graphfables-v1:w2-3:0",
    "capstone": false,
-   "date": "2027-01-07",
-   "serial": 18,
-   "puzzleVersion": 1
+   "date": "2026-12-24",
+   "serial": 15,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0019",
+   "id": "gr-d-0016",
    "template": "lg-extraneous",
    "concept": "logarithms",
    "level": 3,
@@ -533,12 +449,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.68,
    "seed": "graphfables-v1:w2-4:0",
    "capstone": false,
-   "date": "2027-01-08",
-   "serial": 19,
-   "puzzleVersion": 1
+   "date": "2026-12-25",
+   "serial": 16,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0020",
+   "id": "gr-d-0017",
    "template": "tr-vertex",
    "concept": "transformations",
    "level": 3,
@@ -561,12 +477,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.82,
    "seed": "graphfables-v1:w2-5:0",
    "capstone": false,
-   "date": "2027-01-09",
-   "serial": 20,
-   "puzzleVersion": 1
+   "date": "2026-12-26",
+   "serial": 17,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0021",
+   "id": "gr-d-0018",
    "template": "cap-domain-composition",
    "concept": "mixed",
    "level": "capstone",
@@ -589,12 +505,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 10.36,
    "seed": "graphfables-v1:w2-cap:0",
    "capstone": true,
-   "date": "2027-01-10",
-   "serial": 21,
-   "puzzleVersion": 1
+   "date": "2026-12-27",
+   "serial": 18,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0022",
+   "id": "gr-d-0019",
    "template": "lg-value",
    "concept": "logarithms",
    "level": 1,
@@ -617,12 +533,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.58,
    "seed": "graphfables-v1:w3-0:0",
    "capstone": false,
-   "date": "2027-01-11",
-   "serial": 22,
-   "puzzleVersion": 1
+   "date": "2026-12-28",
+   "serial": 19,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0023",
+   "id": "gr-d-0020",
    "template": "pl-roots",
    "concept": "polynomials",
    "level": 1,
@@ -645,12 +561,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.74,
    "seed": "graphfables-v1:w3-1:0",
    "capstone": false,
-   "date": "2027-01-12",
-   "serial": 23,
-   "puzzleVersion": 1
+   "date": "2026-12-29",
+   "serial": 20,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0024",
+   "id": "gr-d-0021",
    "template": "fn-inverse-linear",
    "concept": "functions",
    "level": 2,
@@ -673,12 +589,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 5.22,
    "seed": "graphfables-v1:w3-3:0",
    "capstone": false,
-   "date": "2027-01-13",
-   "serial": 24,
-   "puzzleVersion": 1
+   "date": "2026-12-30",
+   "serial": 21,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0025",
+   "id": "gr-d-0022",
    "template": "tr-point-stretch",
    "concept": "transformations",
    "level": 2,
@@ -701,12 +617,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 5.46,
    "seed": "graphfables-v1:w3-2:0",
    "capstone": false,
-   "date": "2027-01-14",
-   "serial": 25,
-   "puzzleVersion": 1
+   "date": "2026-12-31",
+   "serial": 22,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0026",
+   "id": "gr-d-0023",
    "template": "ex-same-base",
    "concept": "exponentials",
    "level": 3,
@@ -729,12 +645,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.1,
    "seed": "graphfables-v1:w3-4:2",
    "capstone": false,
-   "date": "2027-01-15",
-   "serial": 26,
-   "puzzleVersion": 1
+   "date": "2027-01-01",
+   "serial": 23,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0027",
+   "id": "gr-d-0024",
    "template": "fn-composition",
    "concept": "functions",
    "level": 3,
@@ -757,12 +673,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.28,
    "seed": "graphfables-v1:w3-5:1",
    "capstone": false,
-   "date": "2027-01-16",
-   "serial": 27,
-   "puzzleVersion": 1
+   "date": "2027-01-02",
+   "serial": 24,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0028",
+   "id": "gr-d-0025",
    "template": "cap-parabola-min",
    "concept": "mixed",
    "level": "capstone",
@@ -785,12 +701,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 10.26,
    "seed": "graphfables-v1:w3-cap:0",
    "capstone": true,
-   "date": "2027-01-17",
-   "serial": 28,
-   "puzzleVersion": 1
+   "date": "2027-01-03",
+   "serial": 25,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0029",
+   "id": "gr-d-0026",
    "template": "pl-intercept",
    "concept": "polynomials",
    "level": 1,
@@ -813,12 +729,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.74,
    "seed": "graphfables-v1:w4-0:0",
    "capstone": false,
-   "date": "2027-01-18",
-   "serial": 29,
-   "puzzleVersion": 1
+   "date": "2027-01-04",
+   "serial": 26,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0030",
+   "id": "gr-d-0027",
    "template": "rt-slope",
    "concept": "rates",
    "level": 1,
@@ -841,12 +757,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.82,
    "seed": "graphfables-v1:w4-1:0",
    "capstone": false,
-   "date": "2027-01-19",
-   "serial": 30,
-   "puzzleVersion": 1
+   "date": "2027-01-05",
+   "serial": 27,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0031",
+   "id": "gr-d-0028",
    "template": "rt-quadratic",
    "concept": "rates",
    "level": 2,
@@ -869,12 +785,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 5.44,
    "seed": "graphfables-v1:w4-3:0",
    "capstone": false,
-   "date": "2027-01-20",
-   "serial": 31,
-   "puzzleVersion": 1
+   "date": "2027-01-06",
+   "serial": 28,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0032",
+   "id": "gr-d-0029",
    "template": "tr-point-shift",
    "concept": "transformations",
    "level": 2,
@@ -897,12 +813,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 5.54,
    "seed": "graphfables-v1:w4-2:0",
    "capstone": false,
-   "date": "2027-01-21",
-   "serial": 32,
-   "puzzleVersion": 1
+   "date": "2027-01-07",
+   "serial": 29,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0033",
+   "id": "gr-d-0030",
    "template": "ex-half-life",
    "concept": "exponentials",
    "level": 3,
@@ -925,12 +841,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.36,
    "seed": "graphfables-v1:w4-5:9",
    "capstone": false,
-   "date": "2027-01-22",
-   "serial": 33,
-   "puzzleVersion": 1
+   "date": "2027-01-08",
+   "serial": 30,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0034",
+   "id": "gr-d-0031",
    "template": "fn-inverse-quadratic",
    "concept": "functions",
    "level": 3,
@@ -953,12 +869,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.84,
    "seed": "graphfables-v1:w4-4:0",
    "capstone": false,
-   "date": "2027-01-23",
-   "serial": 34,
-   "puzzleVersion": 1
+   "date": "2027-01-09",
+   "serial": 31,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0035",
+   "id": "gr-d-0032",
    "template": "cap-rate-ratio",
    "concept": "mixed",
    "level": "capstone",
@@ -981,12 +897,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 11.1,
    "seed": "graphfables-v1:w4-cap:0",
    "capstone": true,
-   "date": "2027-01-24",
-   "serial": 35,
-   "puzzleVersion": 1
+   "date": "2027-01-10",
+   "serial": 32,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0036",
+   "id": "gr-d-0033",
    "template": "tr-shift-h",
    "concept": "transformations",
    "level": 1,
@@ -1009,12 +925,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.82,
    "seed": "graphfables-v1:w5-1:0",
    "capstone": false,
-   "date": "2027-01-25",
-   "serial": 36,
-   "puzzleVersion": 1
+   "date": "2027-01-11",
+   "serial": 33,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0037",
+   "id": "gr-d-0034",
    "template": "rt-linear",
    "concept": "rates",
    "level": 1,
@@ -1037,12 +953,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.94,
    "seed": "graphfables-v1:w5-0:0",
    "capstone": false,
-   "date": "2027-01-26",
-   "serial": 37,
-   "puzzleVersion": 1
+   "date": "2027-01-12",
+   "serial": 34,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0038",
+   "id": "gr-d-0035",
    "template": "lg-rules",
    "concept": "logarithms",
    "level": 2,
@@ -1065,12 +981,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 4.66,
    "seed": "graphfables-v1:w5-3:0",
    "capstone": false,
-   "date": "2027-01-27",
-   "serial": 38,
-   "puzzleVersion": 1
+   "date": "2027-01-13",
+   "serial": 35,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0039",
+   "id": "gr-d-0036",
    "template": "ex-doubling",
    "concept": "exponentials",
    "level": 2,
@@ -1093,12 +1009,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 5.34,
    "seed": "graphfables-v1:w5-2:2",
    "capstone": false,
-   "date": "2027-01-28",
-   "serial": 39,
-   "puzzleVersion": 1
+   "date": "2027-01-14",
+   "serial": 36,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0040",
+   "id": "gr-d-0037",
    "template": "lg-exp-solve",
    "concept": "logarithms",
    "level": 3,
@@ -1121,12 +1037,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.74,
    "seed": "graphfables-v1:w5-5:0",
    "capstone": false,
-   "date": "2027-01-29",
-   "serial": 40,
-   "puzzleVersion": 1
+   "date": "2027-01-15",
+   "serial": 37,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0041",
+   "id": "gr-d-0038",
    "template": "pl-multiplicity",
    "concept": "polynomials",
    "level": 3,
@@ -1149,12 +1065,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.84,
    "seed": "graphfables-v1:w5-4:0",
    "capstone": false,
-   "date": "2027-01-30",
-   "serial": 41,
-   "puzzleVersion": 1
+   "date": "2027-01-16",
+   "serial": 38,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0042",
+   "id": "gr-d-0039",
    "template": "cap-inverse-shifted",
    "concept": "mixed",
    "level": "capstone",
@@ -1177,12 +1093,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 10.8,
    "seed": "graphfables-v1:w5-cap:0",
    "capstone": true,
-   "date": "2027-01-31",
-   "serial": 42,
-   "puzzleVersion": 1
+   "date": "2027-01-17",
+   "serial": 39,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0043",
+   "id": "gr-d-0040",
    "template": "fn-domain-sqrt",
    "concept": "functions",
    "level": 1,
@@ -1205,12 +1121,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.76,
    "seed": "graphfables-v1:w6-0:0",
    "capstone": false,
-   "date": "2027-02-01",
-   "serial": 43,
-   "puzzleVersion": 1
+   "date": "2027-01-18",
+   "serial": 40,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0044",
+   "id": "gr-d-0041",
    "template": "tr-shift-v",
    "concept": "transformations",
    "level": 1,
@@ -1233,12 +1149,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.82,
    "seed": "graphfables-v1:w6-1:0",
    "capstone": false,
-   "date": "2027-02-02",
-   "serial": 44,
-   "puzzleVersion": 1
+   "date": "2027-01-19",
+   "serial": 41,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0045",
+   "id": "gr-d-0042",
    "template": "lg-solve",
    "concept": "logarithms",
    "level": 2,
@@ -1261,12 +1177,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 5.18,
    "seed": "graphfables-v1:w6-3:1",
    "capstone": false,
-   "date": "2027-02-03",
-   "serial": 45,
-   "puzzleVersion": 1
+   "date": "2027-01-20",
+   "serial": 42,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0046",
+   "id": "gr-d-0043",
    "template": "ex-percent",
    "concept": "exponentials",
    "level": 2,
@@ -1289,12 +1205,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 5.32,
    "seed": "graphfables-v1:w6-2:0",
    "capstone": false,
-   "date": "2027-02-04",
-   "serial": 46,
-   "puzzleVersion": 1
+   "date": "2027-01-21",
+   "serial": 43,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0047",
+   "id": "gr-d-0044",
    "template": "pl-constant",
    "concept": "polynomials",
    "level": 3,
@@ -1317,12 +1233,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.88,
    "seed": "graphfables-v1:w6-5:1",
    "capstone": false,
-   "date": "2027-02-05",
-   "serial": 47,
-   "puzzleVersion": 1
+   "date": "2027-01-22",
+   "serial": 44,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0048",
+   "id": "gr-d-0045",
    "template": "rt-exponential",
    "concept": "rates",
    "level": 3,
@@ -1345,12 +1261,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.9,
    "seed": "graphfables-v1:w6-4:0",
    "capstone": false,
-   "date": "2027-02-06",
-   "serial": 48,
-   "puzzleVersion": 1
+   "date": "2027-01-23",
+   "serial": 45,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0049",
+   "id": "gr-d-0046",
    "template": "cap-half-lives",
    "concept": "mixed",
    "level": "capstone",
@@ -1373,12 +1289,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 10.84,
    "seed": "graphfables-v1:w6-cap:0",
    "capstone": true,
-   "date": "2027-02-07",
-   "serial": 49,
-   "puzzleVersion": 1
+   "date": "2027-01-24",
+   "serial": 46,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0050",
+   "id": "gr-d-0047",
    "template": "fn-evaluate",
    "concept": "functions",
    "level": 1,
@@ -1401,12 +1317,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.66,
    "seed": "graphfables-v1:w7-0:0",
    "capstone": false,
-   "date": "2027-02-08",
-   "serial": 50,
-   "puzzleVersion": 1
+   "date": "2027-01-25",
+   "serial": 47,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0051",
+   "id": "gr-d-0048",
    "template": "tr-reflect",
    "concept": "transformations",
    "level": 1,
@@ -1429,12 +1345,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.86,
    "seed": "graphfables-v1:w7-1:0",
    "capstone": false,
-   "date": "2027-02-09",
-   "serial": 51,
-   "puzzleVersion": 1
+   "date": "2027-01-26",
+   "serial": 48,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0052",
+   "id": "gr-d-0049",
    "template": "fn-domain-fraction",
    "concept": "functions",
    "level": 2,
@@ -1457,12 +1373,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 5.3,
    "seed": "graphfables-v1:w7-3:0",
    "capstone": false,
-   "date": "2027-02-10",
-   "serial": 52,
-   "puzzleVersion": 1
+   "date": "2027-01-27",
+   "serial": 49,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0053",
+   "id": "gr-d-0050",
    "template": "pl-end",
    "concept": "polynomials",
    "level": 2,
@@ -1485,12 +1401,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 5.4,
    "seed": "graphfables-v1:w7-2:0",
    "capstone": false,
-   "date": "2027-02-11",
-   "serial": 53,
-   "puzzleVersion": 1
+   "date": "2027-01-28",
+   "serial": 50,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0054",
+   "id": "gr-d-0051",
    "template": "lg-extraneous",
    "concept": "logarithms",
    "level": 3,
@@ -1513,12 +1429,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.76,
    "seed": "graphfables-v1:w7-4:0",
    "capstone": false,
-   "date": "2027-02-12",
-   "serial": 54,
-   "puzzleVersion": 1
+   "date": "2027-01-29",
+   "serial": 51,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0055",
+   "id": "gr-d-0052",
    "template": "tr-order",
    "concept": "transformations",
    "level": 3,
@@ -1541,12 +1457,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 8.04,
    "seed": "graphfables-v1:w7-5:0",
    "capstone": false,
-   "date": "2027-02-13",
-   "serial": 55,
-   "puzzleVersion": 1
+   "date": "2027-01-30",
+   "serial": 52,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0056",
+   "id": "gr-d-0053",
    "template": "cap-domain-composition",
    "concept": "mixed",
    "level": "capstone",
@@ -1569,12 +1485,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 10.36,
    "seed": "graphfables-v1:w7-cap:0",
    "capstone": true,
-   "date": "2027-02-14",
-   "serial": 56,
-   "puzzleVersion": 1
+   "date": "2027-01-31",
+   "serial": 53,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0057",
+   "id": "gr-d-0054",
    "template": "lg-value",
    "concept": "logarithms",
    "level": 1,
@@ -1597,12 +1513,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.66,
    "seed": "graphfables-v1:w8-1:0",
    "capstone": false,
-   "date": "2027-02-15",
-   "serial": 57,
-   "puzzleVersion": 1
+   "date": "2027-02-01",
+   "serial": 54,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0058",
+   "id": "gr-d-0055",
    "template": "ex-step",
    "concept": "exponentials",
    "level": 1,
@@ -1625,12 +1541,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.76,
    "seed": "graphfables-v1:w8-0:0",
    "capstone": false,
-   "date": "2027-02-16",
-   "serial": 58,
-   "puzzleVersion": 1
+   "date": "2027-02-02",
+   "serial": 55,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0059",
+   "id": "gr-d-0056",
    "template": "fn-inverse-linear",
    "concept": "functions",
    "level": 2,
@@ -1653,12 +1569,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 5.22,
    "seed": "graphfables-v1:w8-3:0",
    "capstone": false,
-   "date": "2027-02-17",
-   "serial": 59,
-   "puzzleVersion": 1
+   "date": "2027-02-03",
+   "serial": 56,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0060",
+   "id": "gr-d-0057",
    "template": "tr-point-stretch",
    "concept": "transformations",
    "level": 2,
@@ -1681,12 +1597,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 5.46,
    "seed": "graphfables-v1:w8-2:0",
    "capstone": false,
-   "date": "2027-02-18",
-   "serial": 60,
-   "puzzleVersion": 1
+   "date": "2027-02-04",
+   "serial": 57,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0061",
+   "id": "gr-d-0058",
    "template": "fn-composition",
    "concept": "functions",
    "level": 3,
@@ -1709,12 +1625,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.28,
    "seed": "graphfables-v1:w8-5:0",
    "capstone": false,
-   "date": "2027-02-19",
-   "serial": 61,
-   "puzzleVersion": 1
+   "date": "2027-02-05",
+   "serial": 58,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0062",
+   "id": "gr-d-0059",
    "template": "tr-vertex",
    "concept": "transformations",
    "level": 3,
@@ -1737,12 +1653,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.82,
    "seed": "graphfables-v1:w8-4:0",
    "capstone": false,
-   "date": "2027-02-20",
-   "serial": 62,
-   "puzzleVersion": 1
+   "date": "2027-02-06",
+   "serial": 59,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0063",
+   "id": "gr-d-0060",
    "template": "cap-parabola-min",
    "concept": "mixed",
    "level": "capstone",
@@ -1765,12 +1681,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 10.26,
    "seed": "graphfables-v1:w8-cap:1",
    "capstone": true,
-   "date": "2027-02-21",
-   "serial": 63,
-   "puzzleVersion": 1
+   "date": "2027-02-07",
+   "serial": 60,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0064",
+   "id": "gr-d-0061",
    "template": "pl-roots",
    "concept": "polynomials",
    "level": 1,
@@ -1793,12 +1709,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.74,
    "seed": "graphfables-v1:w9-0:0",
    "capstone": false,
-   "date": "2027-02-22",
-   "serial": 64,
-   "puzzleVersion": 1
+   "date": "2027-02-08",
+   "serial": 61,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0065",
+   "id": "gr-d-0062",
    "template": "rt-slope",
    "concept": "rates",
    "level": 1,
@@ -1821,12 +1737,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.82,
    "seed": "graphfables-v1:w9-1:0",
    "capstone": false,
-   "date": "2027-02-23",
-   "serial": 65,
-   "puzzleVersion": 1
+   "date": "2027-02-09",
+   "serial": 62,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0066",
+   "id": "gr-d-0063",
    "template": "rt-quadratic",
    "concept": "rates",
    "level": 2,
@@ -1849,12 +1765,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 5.44,
    "seed": "graphfables-v1:w9-3:0",
    "capstone": false,
-   "date": "2027-02-24",
-   "serial": 66,
-   "puzzleVersion": 1
+   "date": "2027-02-10",
+   "serial": 63,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0067",
+   "id": "gr-d-0064",
    "template": "tr-point-shift",
    "concept": "transformations",
    "level": 2,
@@ -1877,12 +1793,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 5.54,
    "seed": "graphfables-v1:w9-2:0",
    "capstone": false,
-   "date": "2027-02-25",
-   "serial": 67,
-   "puzzleVersion": 1
+   "date": "2027-02-11",
+   "serial": 64,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0068",
+   "id": "gr-d-0065",
    "template": "ex-same-base",
    "concept": "exponentials",
    "level": 3,
@@ -1905,12 +1821,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.06,
    "seed": "graphfables-v1:w9-4:2",
    "capstone": false,
-   "date": "2027-02-26",
-   "serial": 68,
-   "puzzleVersion": 1
+   "date": "2027-02-12",
+   "serial": 65,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0069",
+   "id": "gr-d-0066",
    "template": "fn-inverse-quadratic",
    "concept": "functions",
    "level": 3,
@@ -1933,12 +1849,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.84,
    "seed": "graphfables-v1:w9-5:0",
    "capstone": false,
-   "date": "2027-02-27",
-   "serial": 69,
-   "puzzleVersion": 1
+   "date": "2027-02-13",
+   "serial": 66,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0070",
+   "id": "gr-d-0067",
    "template": "cap-rate-ratio",
    "concept": "mixed",
    "level": "capstone",
@@ -1961,12 +1877,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 11.1,
    "seed": "graphfables-v1:w9-cap:1",
    "capstone": true,
-   "date": "2027-02-28",
-   "serial": 70,
-   "puzzleVersion": 1
+   "date": "2027-02-14",
+   "serial": 67,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0071",
+   "id": "gr-d-0068",
    "template": "pl-intercept",
    "concept": "polynomials",
    "level": 1,
@@ -1989,12 +1905,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.74,
    "seed": "graphfables-v1:w10-0:0",
    "capstone": false,
-   "date": "2027-03-01",
-   "serial": 71,
-   "puzzleVersion": 1
+   "date": "2027-02-15",
+   "serial": 68,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0072",
+   "id": "gr-d-0069",
    "template": "tr-shift-h",
    "concept": "transformations",
    "level": 1,
@@ -2017,12 +1933,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.82,
    "seed": "graphfables-v1:w10-1:1",
    "capstone": false,
-   "date": "2027-03-02",
-   "serial": 72,
-   "puzzleVersion": 1
+   "date": "2027-02-16",
+   "serial": 69,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0073",
+   "id": "gr-d-0070",
    "template": "lg-rules",
    "concept": "logarithms",
    "level": 2,
@@ -2045,12 +1961,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 4.62,
    "seed": "graphfables-v1:w10-3:0",
    "capstone": false,
-   "date": "2027-03-03",
-   "serial": 73,
-   "puzzleVersion": 1
+   "date": "2027-02-17",
+   "serial": 70,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0074",
+   "id": "gr-d-0071",
    "template": "ex-doubling",
    "concept": "exponentials",
    "level": 2,
@@ -2073,12 +1989,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 5.3,
    "seed": "graphfables-v1:w10-2:0",
    "capstone": false,
-   "date": "2027-03-04",
-   "serial": 74,
-   "puzzleVersion": 1
+   "date": "2027-02-18",
+   "serial": 71,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0075",
+   "id": "gr-d-0072",
    "template": "ex-half-life",
    "concept": "exponentials",
    "level": 3,
@@ -2101,12 +2017,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.32,
    "seed": "graphfables-v1:w10-4:8",
    "capstone": false,
-   "date": "2027-03-05",
-   "serial": 75,
-   "puzzleVersion": 1
+   "date": "2027-02-19",
+   "serial": 72,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0076",
+   "id": "gr-d-0073",
    "template": "lg-exp-solve",
    "concept": "logarithms",
    "level": 3,
@@ -2129,12 +2045,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.74,
    "seed": "graphfables-v1:w10-5:0",
    "capstone": false,
-   "date": "2027-03-06",
-   "serial": 76,
-   "puzzleVersion": 1
+   "date": "2027-02-20",
+   "serial": 73,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0077",
+   "id": "gr-d-0074",
    "template": "cap-inverse-shifted",
    "concept": "mixed",
    "level": "capstone",
@@ -2157,12 +2073,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 10.72,
    "seed": "graphfables-v1:w10-cap:0",
    "capstone": true,
-   "date": "2027-03-07",
-   "serial": 77,
-   "puzzleVersion": 1
+   "date": "2027-02-21",
+   "serial": 74,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0078",
+   "id": "gr-d-0075",
    "template": "tr-shift-v",
    "concept": "transformations",
    "level": 1,
@@ -2185,12 +2101,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.82,
    "seed": "graphfables-v1:w11-1:0",
    "capstone": false,
-   "date": "2027-03-08",
-   "serial": 78,
-   "puzzleVersion": 1
+   "date": "2027-02-22",
+   "serial": 75,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0079",
+   "id": "gr-d-0076",
    "template": "rt-linear",
    "concept": "rates",
    "level": 1,
@@ -2213,12 +2129,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.94,
    "seed": "graphfables-v1:w11-0:1",
    "capstone": false,
-   "date": "2027-03-09",
-   "serial": 79,
-   "puzzleVersion": 1
+   "date": "2027-02-23",
+   "serial": 76,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0080",
+   "id": "gr-d-0077",
    "template": "lg-solve",
    "concept": "logarithms",
    "level": 2,
@@ -2241,12 +2157,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 5.1,
    "seed": "graphfables-v1:w11-3:0",
    "capstone": false,
-   "date": "2027-03-10",
-   "serial": 80,
-   "puzzleVersion": 1
+   "date": "2027-02-24",
+   "serial": 77,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0081",
+   "id": "gr-d-0078",
    "template": "ex-percent",
    "concept": "exponentials",
    "level": 2,
@@ -2269,12 +2185,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 5.32,
    "seed": "graphfables-v1:w11-2:0",
    "capstone": false,
-   "date": "2027-03-11",
-   "serial": 81,
-   "puzzleVersion": 1
+   "date": "2027-02-25",
+   "serial": 78,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0082",
+   "id": "gr-d-0079",
    "template": "pl-multiplicity",
    "concept": "polynomials",
    "level": 3,
@@ -2297,12 +2213,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.84,
    "seed": "graphfables-v1:w11-4:0",
    "capstone": false,
-   "date": "2027-03-12",
-   "serial": 82,
-   "puzzleVersion": 1
+   "date": "2027-02-26",
+   "serial": 79,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0083",
+   "id": "gr-d-0080",
    "template": "pl-constant",
    "concept": "polynomials",
    "level": 3,
@@ -2325,12 +2241,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.88,
    "seed": "graphfables-v1:w11-5:1",
    "capstone": false,
-   "date": "2027-03-13",
-   "serial": 83,
-   "puzzleVersion": 1
+   "date": "2027-02-27",
+   "serial": 80,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0084",
+   "id": "gr-d-0081",
    "template": "cap-half-lives",
    "concept": "mixed",
    "level": "capstone",
@@ -2353,12 +2269,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 10.84,
    "seed": "graphfables-v1:w11-cap:0",
    "capstone": true,
-   "date": "2027-03-14",
-   "serial": 84,
-   "puzzleVersion": 1
+   "date": "2027-02-28",
+   "serial": 81,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0085",
+   "id": "gr-d-0082",
    "template": "fn-domain-sqrt",
    "concept": "functions",
    "level": 1,
@@ -2381,12 +2297,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.76,
    "seed": "graphfables-v1:w12-0:0",
    "capstone": false,
-   "date": "2027-03-15",
-   "serial": 85,
-   "puzzleVersion": 1
+   "date": "2027-03-01",
+   "serial": 82,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0086",
+   "id": "gr-d-0083",
    "template": "tr-reflect",
    "concept": "transformations",
    "level": 1,
@@ -2409,12 +2325,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 2.86,
    "seed": "graphfables-v1:w12-1:0",
    "capstone": false,
-   "date": "2027-03-16",
-   "serial": 86,
-   "puzzleVersion": 1
+   "date": "2027-03-02",
+   "serial": 83,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0087",
+   "id": "gr-d-0084",
    "template": "fn-domain-fraction",
    "concept": "functions",
    "level": 2,
@@ -2437,12 +2353,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 5.26,
    "seed": "graphfables-v1:w12-3:0",
    "capstone": false,
-   "date": "2027-03-17",
-   "serial": 87,
-   "puzzleVersion": 1
+   "date": "2027-03-03",
+   "serial": 84,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0088",
+   "id": "gr-d-0085",
    "template": "pl-end",
    "concept": "polynomials",
    "level": 2,
@@ -2465,12 +2381,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 5.4,
    "seed": "graphfables-v1:w12-2:0",
    "capstone": false,
-   "date": "2027-03-18",
-   "serial": 88,
-   "puzzleVersion": 1
+   "date": "2027-03-04",
+   "serial": 85,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0089",
+   "id": "gr-d-0086",
    "template": "lg-extraneous",
    "concept": "logarithms",
    "level": 3,
@@ -2493,12 +2409,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.68,
    "seed": "graphfables-v1:w12-5:0",
    "capstone": false,
-   "date": "2027-03-19",
-   "serial": 89,
-   "puzzleVersion": 1
+   "date": "2027-03-05",
+   "serial": 86,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0090",
+   "id": "gr-d-0087",
    "template": "rt-exponential",
    "concept": "rates",
    "level": 3,
@@ -2521,12 +2437,12 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 7.9,
    "seed": "graphfables-v1:w12-4:8",
    "capstone": false,
-   "date": "2027-03-20",
-   "serial": 90,
-   "puzzleVersion": 1
+   "date": "2027-03-06",
+   "serial": 87,
+   "puzzleVersion": 2
   },
   {
-   "id": "gr-d-0091",
+   "id": "gr-d-0088",
    "template": "cap-domain-composition",
    "concept": "mixed",
    "level": "capstone",
@@ -2549,9 +2465,9 @@ window.GRAPHFABLES_BANK = {
    "difficulty": 10.36,
    "seed": "graphfables-v1:w12-cap:0",
    "capstone": true,
-   "date": "2027-03-21",
-   "serial": 91,
-   "puzzleVersion": 1
+   "date": "2027-03-07",
+   "serial": 88,
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
