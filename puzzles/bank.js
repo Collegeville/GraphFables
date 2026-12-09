@@ -2468,6 +2468,90 @@ window.GRAPHFABLES_BANK = {
    "date": "2027-03-07",
    "serial": 88,
    "puzzleVersion": 2
+  },
+  {
+   "id": "gr-d-0089",
+   "template": "tr-shift-h",
+   "concept": "transformations",
+   "level": 1,
+   "title": "Which way?",
+   "prompt": "The graph of y = (x − 3)³ is the graph of y = x³ moved…",
+   "choices": [
+    "3 units right",
+    "3 units up",
+    "3 units left",
+    "3 units down"
+   ],
+   "answer": 0,
+   "explanation": "Every point moves to where x − 3 takes the old x-value: the old x = 0 is now at x = 3, 3 units right. 3 units up: treated a change inside the function as a vertical shift. 3 units left: read the minus sign as the direction: inside the function, shifts go the opposite way. 3 units down: treated a change inside the function as a vertical shift, and down.",
+   "moral": "Inside the function, shifts go the opposite way to the sign.",
+   "difficultyInputs": {
+    "level": 1,
+    "steps": 1,
+    "words": 16
+   },
+   "difficulty": 2.82,
+   "seed": "graphfables-v1:w0-0:0",
+   "capstone": false,
+   "date": "2027-03-23",
+   "serial": 89,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "gr-d-0090",
+   "template": "lg-rules",
+   "concept": "logarithms",
+   "level": 2,
+   "title": "Log rules",
+   "prompt": "Which equals log(u·v), for positive u and v?",
+   "choices": [
+    "log u + log v",
+    "u · log v",
+    "log u · log v",
+    "log(u + v)"
+   ],
+   "answer": 0,
+   "explanation": "A log turns multiplication into addition: log(u·v) = log u + log v. u · log v: treated u like a power. log u · log v: moved the multiplication outside the logs. log(u + v): turned the product into a sum inside the log.",
+   "moral": "Logs turn products into sums, not products into products.",
+   "difficultyInputs": {
+    "level": 2,
+    "steps": 1,
+    "words": 8
+   },
+   "difficulty": 4.66,
+   "seed": "graphfables-v1:w0-3:0",
+   "capstone": false,
+   "date": "2027-03-24",
+   "serial": 90,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "gr-d-0091",
+   "template": "fn-domain-sqrt",
+   "concept": "functions",
+   "level": 1,
+   "title": "Where is it defined?",
+   "prompt": "For real numbers, what is the domain of f(x) = √(x − 5)?",
+   "choices": [
+    "x > 5",
+    "All real numbers",
+    "x ≥ 5",
+    "x ≥ −5"
+   ],
+   "answer": 2,
+   "explanation": "The inside must not be negative: x − 5 ≥ 0, so x ≥ 5. Zero is allowed: √0 = 0. x > 5: left out x = 5, where the root is √0 = 0. All real numbers: forgot that square roots of negative numbers aren't real. x ≥ −5: flipped the sign of the 5.",
+   "moral": "A square root needs what's inside to be zero or more.",
+   "difficultyInputs": {
+    "level": 1,
+    "steps": 1,
+    "words": 13
+   },
+   "difficulty": 2.76,
+   "seed": "graphfables-v1:w0-1:0",
+   "capstone": false,
+   "date": "2027-04-05",
+   "serial": 91,
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [
